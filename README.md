@@ -1,1 +1,1 @@
-# 2.-ecommerce-devops-demo
+# Online Shopping App - Cart Module (Dev 2)
