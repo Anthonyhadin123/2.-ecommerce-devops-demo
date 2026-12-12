@@ -1,1 +1,1 @@
-# Online Shopping App - Cart Module (Dev 2)
+# Online Shopping App - Login Module (Dev 1) & Cart Module (Dev 2)
