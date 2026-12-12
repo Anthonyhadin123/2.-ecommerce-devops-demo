@@ -1,1 +1,1 @@
-# 2.-ecommerce-devops-demo
+# Online Shopping App - Login Module (Dev 1)
